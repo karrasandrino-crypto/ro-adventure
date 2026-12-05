@@ -522,7 +522,8 @@
             "expired": "Nag-expire noong %{date}",
             "expired_title": "Nag-expire na ang reference ng bayad",
             "labelled_code": "%{label}: %{code}"
-          }
+          },
+          "open_test_payment": "Buksan ang pagsubok na pagbabayad"
         },
         "update_payment_method": "I-update ang paraan ng pagbabayad",
         "order_covered_by_store_credit_notice": "Ang iyong order ay babayaran gamit ang iyong store credit.",
@@ -749,7 +750,9 @@
               "view_instructions": "Tingnan ang mga tagubilin sa pagbabayad",
               "view_instructions_accessibility_label": "Tingnan ang mga instruksyon sa pagbabayad (bubukas sa bagong tab)",
               "show_barcode": "Ipakita ang barcode"
-            }
+            },
+            "payment_option_details": "Magbayad sa anumang tindahan ng FamilyMart, Lawson, Ministop, o Seicomart sa loob ng 3 araw, gamit ang payment code na matatanggap mo pagkatapos mag-checkout",
+            "payment_option_details_with_seven_eleven": "Magbayad sa anumang tindahan ng 7-Eleven, FamilyMart, Lawson, Ministop, o Seicomart sa loob ng 3 araw, gamit ang payment code na matatanggap mo pagkatapos mag-checkout"
           },
           "oxxo": {
             "voucher": {
@@ -934,8 +937,14 @@
           "gift_card_spoken_label": "Gamitin ang gift card na nagtatapos sa %{last_characters}",
           "gift_card_switch_label": "Gamitin ang gift card na nagtatapos sa %{last_characters}, mayroong %{amount} na magagamit",
           "store_credit_switch_label": "Gamitin ang store credit, %{amount} ang magagamit",
-          "disabled_switch_label": "%{label}, %{reason}"
-        }
+          "disabled_switch_label": "%{label}, %{reason}",
+          "remaining_balance": "%{amount} natitira"
+        },
+        "card_fields_unavailable_single_html": "Hindi available ang mga pagbabayad sa credit at debit card sa ngayon.<br><a href=\"%{current_url}\">I-refresh ang pahinang ito</a> o subukan muli mamaya.",
+        "default_card_set": "{{card}} na ang iyong default na card",
+        "ach_label": "Direktang Pag-debito ng ACH",
+        "wero_label": "Wero",
+        "subscription_charges_payment_method_notice": "Gagamitin ang %{payment_method} para sa mga bayarin sa subscription"
       },
       "processing": {
         "wait": {
@@ -1352,7 +1361,9 @@
         "gift_card_sent_confirmation": "Naipadala na ang mga gift card",
         "qr_code": {
           "send_link_to_phone": "O magpadala ng link sa iyong telepono",
-          "title": "I-track sa iyong telepono"
+          "title": "I-track sa iyong telepono",
+          "track_in_browser": "O kaya, %{link}",
+          "track_in_browser_link": "subaybayan sa iyong browser"
         },
         "shop_qr_with_sms_upsell": {
           "qr_code": {
@@ -1654,6 +1665,19 @@
           "ship_separately": {
             "one": "ipadala ito nang hiwalay",
             "other": "ipadala sila nang magkahiwalay"
+          },
+          "location_heading": "Hindi available para sa pagkuha sa %{location}",
+          "select_location_or_ship_separately": {
+            "one": "Pumili ng ibang lokasyon para sa pagkuha o ipadala ito nang hiwalay.",
+            "other": "Pumili ng ibang lokasyon para sa pagkuha o ipadala ang mga ito nang magkahiwalay."
+          },
+          "select_location_or_remove_items": {
+            "one": "Pumili ng ibang lokasyon ng pagkuha o alisin ito.",
+            "other": "Pumili ng ibang lokasyon ng pagkuha o alisin ang mga ito."
+          },
+          "ship_items_separately": {
+            "one": "Ihiwalay ang pagpapadala ng item",
+            "other": "Ihiwalay ang pagpapadala ng mga item"
           }
         },
         "bundle_removal_modal": {
@@ -1661,6 +1685,15 @@
             "one": "Ang {{items}} ay bahagi ng {{bundle}}. Tatanggalin din ang mga item na kasama sa bundle.",
             "other": "Ang {{items}} ay bahagi ng {{bundle}}. Tatanggalin din ang mga bundled na item."
           }
+        },
+        "all_items_available": "Lahat ng item ay available",
+        "available_item_count": {
+          "one": "%{available} ng %{count} item ang available",
+          "other": "%{available} ng %{count} item ang available"
+        },
+        "available_of_item_count": {
+          "one": "%{available} ng %{count} item",
+          "other": "%{available} ng %{count} mga item"
         }
       },
       "split_delivery": {
@@ -2487,7 +2520,8 @@
           "removed": "Inalis",
           "subtracted": "Inalis ang %{count}",
           "returned": "Ibinalik ang %{count}",
-          "return_line_item_removed": "Inalis ang %{count} mula sa return"
+          "return_line_item_removed": "Inalis ang %{count} mula sa return",
+          "added_single": "Idinagdag"
         },
         "additional_payment_requested": "Kailangan ang bayad na %{total_outstanding}",
         "checkout_review_and_pay": "Na-update ang iyong order na %{order_name}. Suriin ang mga pagbabagong ito, pagkatapos ay magbayad upang kumpirmahin ang iyong order.",
@@ -2548,7 +2582,11 @@
           "year": {
             "one": "taon",
             "other": "%{count} na taon"
-          }
+          },
+          "day_single": "araw",
+          "week_single": "linggo",
+          "month_single": "buwan",
+          "year_single": "taon"
         },
         "recurring_totals": "%{total_price} tuwing %{interval}",
         "recurring_totals_with_initial_order_shipping_discount": "Unang bayad %{total_price_with_discount}, pagkatapos ay %{recurring_total}",
@@ -2557,7 +2595,8 @@
             "one": "Unang bayad %{total_price}",
             "other": "Unang %{count} na bayad na %{total_price} bawat isa"
           },
-          "following_cycles": ", pagkatapos ay %{total_price} kada %{interval}"
+          "following_cycles": ", pagkatapos ay %{total_price} kada %{interval}",
+          "first_cycles_single": "Unang bayad %{total_price}"
         },
         "recurring_totals_with_initial_order_shipping_discount_with_policies": {
           "first_cycles": {
@@ -3151,6 +3190,11 @@
         },
         "payment": {
           "payment_options": "Tingnan ang lahat ng paraan ng pagbabayad"
+        },
+        "errors": {
+          "validation": "Paki-check ang iyong impormasyon at subukan muli",
+          "discount_invalid": "Hindi magamit ang discount code na ito sa order na ito.",
+          "general": "Nagkaroon ng error. Pakisubukan muli."
         }
       },
       "payment_collection": {
@@ -3255,7 +3299,9 @@
         "spend_permission_paused": "Sinuspinde ng mamimili ang pahintulot na ito sa paggastos.",
         "spend_permission_missing": "Walang aktibong pahintulot sa paggastos ang mamimili para sa ahenteng ito.",
         "spend_permission_unavailable": "Hindi masuri ang pahintulot sa paggastos ng mamimili. Subukan muli mamaya.",
-        "payment_method_unavailable": "Nagkaroon ng problema sa pagproseso ng iyong pagbabayad. Subukan muli gamit ang ibang paraan ng pagbabayad."
+        "payment_method_unavailable": "Nagkaroon ng problema sa pagproseso ng iyong pagbabayad. Subukan muli gamit ang ibang paraan ng pagbabayad.",
+        "no_payable_payment_line": "Hindi mabayaran ang order na ito. Makipag-ugnayan sa tindahan.",
+        "card_reentry_required": "Hindi magamit ang kard na ito. Idagdag itong muli o gumamit ng ibang paraan ng pagbabayad."
       },
       "shipping_errors": {
         "shipping_method": "Nagbago ang mga opsyon sa pagpapadala para sa iyong order. Suriin ang iyong pinili.",
@@ -3278,7 +3324,8 @@
         "unavailable_address_country": "Hindi available ang pagpapadala sa bansang pinili mo. Gumamit ng ibang address para magpatuloy.",
         "unavailable_selected_address": "Hindi available ang pag-ship sa napiling address",
         "unavailable_selected_address_for_region": "Hindi available ang pagpapadala sa {{region}}. Pumili ng ibang address para magpatuloy",
-        "no_delivery_strategy_available": "Hindi maipadala ang iyong order sa napiling address. Suriin ang iyong address upang matiyak na tama ito at subukan muli, o gumamit ng ibang address."
+        "no_delivery_strategy_available": "Hindi maipadala ang iyong order sa napiling address. Suriin ang iyong address upang matiyak na tama ito at subukan muli, o gumamit ng ibang address.",
+        "shipping_method_not_available_generic_single": "Hindi maipadala ang iyong order sa napiling address. Suriin ang iyong address para matiyak na tama ito at subukan muli, o pumili ng ibang address."
       },
       "alternative_payment_method_banner": {
         "express_checkout": "Mabilisang pagbabayad",
@@ -3385,10 +3432,20 @@
             "year": {
               "one": "taon-taon",
               "other": "tuwing %{count} na taon"
-            }
+            },
+            "day_single": "araw-araw",
+            "week_single": "linggo-linggo",
+            "month_single": "kada buwan",
+            "year_single": "taon-taon"
           },
           "multiple_subscriptions_shipping_price_label": "%{shipping_price} bawat delivery",
-          "prepaid_shipping_price_label": "%{shipping_price} bawat delivery x %{delivery_interval_count}"
+          "prepaid_shipping_price_label": "%{shipping_price} bawat delivery x %{delivery_interval_count}",
+          "prepaid_order_one_cycle_single": "%{shipping_price} para sa 1 pang delivery",
+          "prepaid_order_one_cycle_delivery_not_included_single": "%{shipping_price} para sa 1 delivery",
+          "prepaid_order_no_cycle_single": "%{shipping_price} para sa 1 pang delivery, na susundan ng %{recurring_order_shipping_price}",
+          "prepaid_order_no_cycle_delivery_not_included_single": "%{shipping_price} para sa 1 paghahatid, na susundan ng %{recurring_order_shipping_price}",
+          "first_n_order_free_single": "Libre ang unang order",
+          "free_for_first_n_order_single": "Para sa unang order"
         },
         "one_time_purchase_shipping": "Isang beses na pagpapadala",
         "duties_and_taxes_title": "Mga tungkulin at buwis",
@@ -3551,7 +3608,9 @@
         },
         "included_rate_label": "Kasama",
         "included_rate_accessibility_label": "Kasama sa pinagsamang bayad sa pagpapadala",
-        "protected_destination_notice": "Direktang ipapadala ang iyong order kay {{firstName}}."
+        "protected_destination_notice": "Direktang ipapadala ang iyong order kay {{firstName}}.",
+        "unbranded_description_with_fulfillment_days_single": "Ipadadala sa susunod na araw ng negosyo",
+        "other_method_single": "1 iba pang paraan na available sa"
       },
       "localized_fields": {
         "additional_information": {
@@ -3605,7 +3664,8 @@
         "subtitle_must_use": "Iapadala ang iyong order sa address na ito.",
         "continue": "Magpatuloy gamit ang address na ito",
         "use_saved_address": "Gumamit ng ibang address",
-        "return_to_cart": "Bumalik sa cart"
+        "return_to_cart": "Bumalik sa cart",
+        "subtitle_single": "Ipadadala ang order na ito sa address na ibinigay ni {{merchant}}."
       },
       "marketplaces": {
         "legal_notice": {
@@ -4454,7 +4514,10 @@
         },
         "contracts_update_failed": "Hindi na-update ang ilang kontrata ng subscription",
         "subscription_contracts_updated": "Na-update ang {{succeeded}} sa {{total}} subscription",
-        "invalid_wallet_type_error": "Maling uri ng wallet."
+        "invalid_wallet_type_error": "Maling uri ng wallet.",
+        "add_in_wallet_helper": "Magpapatuloy ka sa {{paymentMethodName}} upang idagdag ang paraang ito ng pagbabayad. Hindi ka sisingilin.",
+        "continue_button": "Magpatuloy",
+        "method_list_accessibility_label": "Paraan ng pagbabayad"
       },
       "three_d_secure": {
         "title": "3D Secure",
@@ -4550,7 +4613,9 @@
         "default_checkbox": "Itakda bilang default",
         "default_checkbox_accessibility_label": "Gawing default na paraan ng pagbabayad ito",
         "replace_payment_method_button": "Palitan",
-        "edit_in_wallet_helper": "Para i-update ang paraang ito ng pagbabayad, i-edit sa {{paymentMethodName}}"
+        "edit_in_wallet_helper": "Para i-update ang paraang ito ng pagbabayad, i-edit sa {{paymentMethodName}}",
+        "update_in_wallet_button_accessibility_label": "I-update ang paraan ng pagbabayad sa {{walletName}}",
+        "update_in_wallet_helper": "I-update ang paraang ito ng pagbabayad sa {{walletName}}. Hindi ka sisingilin."
       },
       "edit_payment_method": {
         "title": "Baguhin ang paraan ng pagbabayad",
@@ -4669,7 +4734,12 @@
       "card_update_consent_subscriptions": "Ang paraan ng pagbabayad na ito ay ise-save para sa mga susunod na transaksyon at maaaring gamitin para sa anumang paulit-ulit o naka-schedule na pagbabayad.",
       "digital_wallet_title": "Digital wallet",
       "credit_or_debit_card_title": "Credit o debit card",
-      "credit_card_title": "Credit card"
+      "credit_card_title": "Credit card",
+      "captcha": {
+        "load_failed_error": "Hindi ma-load ang CAPTCHA. Subukan muli.",
+        "title_accessibility_label": "Kumpletuhin ang CAPTCHA upang magpatuloy"
+      },
+      "card_on_file_consent_required": "Lagyan ng tsek ang kahon para i-save ang card na ito"
     },
     "payment_method_brands": {
       "visa": "Visa",
@@ -4710,7 +4780,8 @@
       "grabpay": "GrabPay",
       "multibanco": "Multibanco",
       "paynow": "Magbayad Ngayon",
-      "scalapay": "Scalapay"
+      "scalapay": "Scalapay",
+      "wero": "Wero"
     },
     "privacy_banner": {
       "cookie_preferences_link": "Mga kagustuhan sa cookie"
@@ -4765,7 +4836,8 @@
         },
         "discount_added": "Idinagdag na diskwento",
         "discount_removed": "Inalis ang diskwento",
-        "discount_updated": "Na-update na ang diskwento"
+        "discount_updated": "Na-update na ang diskwento",
+        "change_column_accessibility_label": "Palitan"
       },
       "shop_pay": {
         "order_completed_with": "Nakumpleto ang order gamit ang",
@@ -4833,7 +4905,8 @@
       "grouped_view_components": {
         "expand_line_items": "Ipakita ang {{count}} (na) aytem",
         "collapse_line_items": "Itago ang {{count}} (na) aytem",
-        "line_item_summary_list_accessibility_label": "Mga item sa bundle na {{productTitle}}"
+        "line_item_summary_list_accessibility_label": "Mga item sa bundle na {{productTitle}}",
+        "one_time_purchase": "Isang beses na pagbili"
       },
       "discount": "Diskwento",
       "discount_order_stacking": {
@@ -4917,7 +4990,11 @@
           "reference_number": "Numero ng sanggunian:",
           "section_title": "Mga tagubilin sa pagbabayad",
           "show_barcode": "Ipakita ang barcode",
-          "show_barcode_accessibility_label": "Ipakita ang barcode (magbubukas ng bagong window)"
+          "show_barcode_accessibility_label": "Ipakita ang barcode (magbubukas ng bagong window)",
+          "access_to_pay": "Para makita kung paano magbayad, {{link}}",
+          "send_new_link": "magpadala ng bagong link",
+          "sign_in": "mag-sign in",
+          "sign_in_or_send_new_link": "mag-sign in o magpadala ng bagong link"
         },
         "paid_at_store_chain": "Binayaran sa {{storeChain}}",
         "status": {
@@ -4988,7 +5065,8 @@
       "subtotal": "Kabuuan (Subtotal)",
       "subtotal_label_with_quantity": {
         "one": "Kabuuan (Subtotal)",
-        "other": "Kabuuang Presyo · {{count}} (na) item"
+        "other": "Kabuuang Presyo · {{count}} (na) item",
+        "1": "Kabuuan (Subtotal)"
       },
       "summary_list_title_accessibility_label": "I-order ang mga item",
       "summary_title": "Buod ng order",
@@ -5018,7 +5096,12 @@
         "returns_on_eligible_items": "Pagbabalik ng mga kwalipikadong item",
         "trusted_delivery": "Mapagkakatiwalaang paghahatid"
       },
-      "return_deadline_details_accessibility_label": "Mga detalye ng palugit ng pagbabalik"
+      "return_deadline_details_accessibility_label": "Mga detalye ng palugit ng pagbabalik",
+      "line_item_columns": {
+        "description_accessibility_label": "Paglalarawan",
+        "price_accessibility_label": "Presyo",
+        "product_image_accessibility_label": "Larawan ng produkto"
+      }
     },
     "addresses": {
       "add_button": "Idagdag ang address",
@@ -5388,7 +5471,9 @@
               "no_shop_cash_label": "Ang order na ito ay hindi kwalipikado para sa late delivery claim dahil hindi ito binayaran gamit ang Shop Pay.",
               "no_longer_guaranteed_label": "Ang mga item na ito ay wala nang garantiya ng paghahatid.",
               "claim_shop_cash_title": "I-scan para i-claim ang {{amount}} sa Shop Cash",
-              "claim_shop_cash_description": "Maaari mong gamitin ang iyong Shop Cash sa mga susunod na pagbili sa Shop app."
+              "claim_shop_cash_description": "Maaari mong gamitin ang iyong Shop Cash sa mga susunod na pagbili sa Shop app.",
+              "qr_unavailable_title": "Hindi namin ma-load ang iyong claim code",
+              "qr_unavailable_description": "Mangyaring subukan muli mamaya."
             }
           }
         },
@@ -5434,11 +5519,14 @@
             "picked_up": "Nakuha",
             "ready_for_pickup": "Handa na para sa pickup ng courier",
             "ready_for_recipient_pickup": "Handa na para kunin",
-            "returning_to_sender": "Ibabalik sa nagpadala"
+            "returning_to_sender": "Ibabalik sa nagpadala",
+            "returned_to_sender": "Binalik sa nagpadala"
           },
           "delivery_progress_for_shipment_accessibility_label": "Progreso ng pagpapadala para sa shipment {{position}}",
           "tracking_link_accessibility_label": "I-track ang shipment na {{carrier}} na {{trackingNumber}} (magbubukas sa bagong window)",
-          "unknown_carrier_banner": "Makipag-ugnayan sa amin para sa karagdagang impormasyon"
+          "unknown_carrier_banner": "Makipag-ugnayan sa amin para sa karagdagang impormasyon",
+          "returned_to_sender_banner": "Ang kargamentong ito ay ibinalik sa amin. Makipag-ugnayan sa amin para sa mga susunod na hakbang.",
+          "returning_to_sender_banner": "Ibinabalik sa amin ang kargamentong ito. Makipag-ugnayan sa amin para sa mga susunod na hakbang."
         },
         "attempted_delivery_label": "Sinubukang i-deliver",
         "attempted_to_deliver_label": "Sinubukang ihatid",
@@ -5595,12 +5683,14 @@
       "buy_again_review": {
         "quantity_update": {
           "heading": "Pagbabago ng dami",
-          "body": "Nagbago ang dami ng mga item na ito at na-update na ang mga ito sa iyong cart."
+          "body": "Nagbago ang dami ng mga item na ito at na-update na ang mga ito sa iyong cart.",
+          "body_with_left_out": "Nagdagdag ng mga item sa iyong cart, ngunit mas mababa ang dami ng mga item na ito na available kumpara sa dati mong binili"
         },
         "out_of_stock": {
           "heading": "Walang stock",
           "body": "May ilang item na hindi na available at hindi naisama sa iyong cart.",
-          "none_body": "Ang mga item na ito ay hindi na available."
+          "none_body": "Ang mga item na ito ay hindi na available.",
+          "heading_with_cart": "May ilang item na out of stock"
         },
         "unavailable_in_market": {
           "heading": {
@@ -5614,6 +5704,10 @@
           "none_body": {
             "one": "Ang produktong ito ay hindi available sa iyong bansa/rehiyon.",
             "other": "Ang mga produktong ito ay hindi available sa iyong bansa/rehiyon."
+          },
+          "heading_no_cart": {
+            "one": "Hindi available ang item",
+            "other": "Hindi available ang mga item"
           }
         },
         "gift_card_sent": {
@@ -5630,7 +5724,8 @@
         },
         "none": {
           "heading": "Hindi maidadagdag ang mga item",
-          "body": "Hindi available ang mga item na ito."
+          "body": "Hindi available ang mga item na ito.",
+          "heading_not_added": "Hindi ma-add ang mga item sa cart"
         },
         "not_added": {
           "body": "Walang sinuman sa mga item na ito ang idinagdag sa iyong cart."
@@ -5673,7 +5768,8 @@
           "order_details": "Bumalik sa order",
           "order_list": "Bumalik sa mga order",
           "store": "Ibalik sa tindahan"
-        }
+        },
+        "buy_new_gift_card": "Bumili ng bagong gift card"
       }
     },
     "callback": {
@@ -6089,6 +6185,23 @@
         "message": "Masyado nang maraming pagsubok",
         "description": "Pakisubukang muli pagkalipas ng ilang minuto"
       }
+    },
+    "gift_cards": {
+      "copied": "Kinopya na ang code ng gift card",
+      "copy_card_code_accessibility_label": "Kopyahin ang gift card code na nagtatapos sa {{lastCharacters}}",
+      "copy_failed": "Hindi makopya ang gift card code",
+      "details_modal": {
+        "code_label": "Code ng gift card",
+        "code_load_error": "Hindi ma-load ang gift card code.",
+        "code_loading_accessibility_message": "Pag-load ng gift card code",
+        "gift_card_accessibility_label": "Gift card na nagtatapos sa {{lastCharacters}}",
+        "masked_code_accessibility_label": "Kodigo ng gift card na nagtatapos sa {{lastCharacters}}",
+        "title": "Gift card"
+      },
+      "expires_on": "Mag-e-expire sa {{date}}",
+      "gift_card_tile_accessibility_label": "Gift card na nagtatapos sa {{lastCharacters}}, balanse {{formattedBalance}}",
+      "section_title": "Store credit at mga gift card",
+      "store_credit_tile_accessibility_label": "Store credit, balanse {{formattedBalance}}"
     }
   },
   "general": {
