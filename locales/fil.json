@@ -1914,6 +1914,14 @@
           "continue_purchase_in_window": "Magpatuloy sa pagbili sa window ng {{walletName}}",
           "and_return_to_checkout": "at bumalik sa Checkout",
           "cancel": "Kanselahin"
+        },
+        "shipping_option_for_every_delivery": "{{option}} sa bawat paghahatid",
+        "pickup_option_for_every_pickup": "{{option}} sa bawat pagkuha",
+        "recurring_shipping_option": "Paulit-ulit: {{options}}",
+        "one_time_items_shipping_option": "Mga one-time na item: {{options}}",
+        "first_shipment_shipping_option": {
+          "one": "Unang pagpapadala: {{options}}",
+          "other": "Unang mga shipment: {{options}}"
         }
       },
       "contact": {
@@ -2011,7 +2019,19 @@
         "address1_label": "Tirahan",
         "street_name_label": "Kalye",
         "optional_street_name_label": "Kalye (opsyonal)",
-        "street_number_label": "Numero ng gusali"
+        "street_number_label": "Numero ng gusali",
+        "house_number_and_addition_label": "Numero ng bahay at karagdagan",
+        "optional_house_number_and_addition_label": "Numero ng bahay at karagdagan (opsyonal)",
+        "other_address_details_label": "Iba pang detalye ng address",
+        "optional_other_address_details_label": "Iba pang detalye ng address (opsyonal)",
+        "house_flat_number_building_label": "Numero ng bahay/flat, gusali, atbp.",
+        "optional_house_flat_number_building_label": "Numero ng bahay / flat, gusali, atbp. (opsyonal)",
+        "street_road_area_label": "Kalye / daan / lugar",
+        "optional_street_road_area_label": "Kalye / daan / lugar (opsyonal)",
+        "landmark_label": "Landmark",
+        "optional_landmark_label": "Landmark (opsyonal)",
+        "town_label": "Bayan",
+        "city_town_label": "Lungsod/Bayan"
       },
       "delivery_options": {
         "free_total_label": "Libre",
@@ -2556,7 +2576,8 @@
         "message": "Salamat, pinapahalagahan namin ito.",
         "preset_label": "%{tip_percent}%",
         "no_tip_label": "Wala",
-        "not_available_with_spi": "Hindi available sa Shop Pay Installments"
+        "not_available_with_spi": "Hindi available sa Shop Pay Installments",
+        "custom_option_label": "Iba pa"
       },
       "open_graph_meta_tag": {
         "title_with_products": {
@@ -2811,7 +2832,10 @@
           }
         },
         "out_of_stock_in_context_label": "Ang produktong ito ay hindi available sa iyong bansa/rehiyon.",
-        "unavailable_at_pickup_location_label": "Ang item na ito ay hindi maaaring kunin sa napiling lokasyon."
+        "unavailable_at_pickup_location_label": "Ang item na ito ay hindi maaaring kunin sa napiling lokasyon.",
+        "items_unavailable_at_pickup_location": "May ilang item na hindi maaaring kunin sa napiling lokasyon.",
+        "item_unavailable_for_shipping": "Hindi maipadala ang item na ito. Piliin ang pagkuha nito sa halip.",
+        "item_unavailable_for_pickup": "Hindi maaaring kunin ang item na ito. Piliin ang pagpapadala sa halip."
       },
       "contextual_availability": {
         "title": {
@@ -3043,7 +3067,14 @@
         "address_first_name_blank": "Ilagay ang unang pangalan",
         "address_first_name_too_long": "Masyadong mahaba ang pangalan (hanggang 255 karakter lamang)",
         "address_first_name_contains_emojis": "Ang unang pangalan ay hindi maaaring maglaman ng mga emoji",
-        "shop_pay_mobile_phone_blank": "Maglagay ng numero ng mobile phone"
+        "shop_pay_mobile_phone_blank": "Maglagay ng numero ng mobile phone",
+        "address_address1_contains_url": "Hindi maaaring maglaman ng URL ang Address1",
+        "address_address1_contains_email": "Hindi maaaring maglaman ng email address ang Address1",
+        "address_address2_contains_url": "Hindi maaaring maglaman ng URL ang Address2",
+        "address_address2_contains_email": "Hindi maaaring maglaman ng email address ang Address2",
+        "address_city_contains_url": "Hindi maaaring maglaman ng URL ang lungsod",
+        "address_city_contains_email": "Hindi maaaring maglaman ng email address ang lungsod",
+        "address_phone_too_long": "Masyadong mahaba ang numero ng telepono (hanggang 255 character lamang)"
       },
       "order_errors": {
         "creation_failure": "Nagkaroon ng problema sa paggawa ng iyong order. Subukang muli, o makipag-ugnayan sa amin para sa karagdagang detalye.",
@@ -3445,7 +3476,8 @@
           "prepaid_order_no_cycle_single": "%{shipping_price} para sa 1 pang delivery, na susundan ng %{recurring_order_shipping_price}",
           "prepaid_order_no_cycle_delivery_not_included_single": "%{shipping_price} para sa 1 paghahatid, na susundan ng %{recurring_order_shipping_price}",
           "first_n_order_free_single": "Libre ang unang order",
-          "free_for_first_n_order_single": "Para sa unang order"
+          "free_for_first_n_order_single": "Para sa unang order",
+          "shipping_price_due_now_label": "%{shipping_price} ngayon"
         },
         "one_time_purchase_shipping": "Isang beses na pagpapadala",
         "duties_and_taxes_title": "Mga tungkulin at buwis",
