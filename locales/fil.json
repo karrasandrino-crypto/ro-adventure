@@ -534,7 +534,12 @@
           "add_label": "Magdagdag ng store credit",
           "manage_label": "Pamahalaan ang credit sa tindahan",
           "buying_gift_card": "Hindi mo maaaring gamitin ang store credit para bumili ng gift card.",
-          "no_fixed_selling_plans": "Hindi mo maaaring gamitin ang store credit sa mga opsyon ng deferred purchase."
+          "no_fixed_selling_plans": "Hindi mo maaaring gamitin ang store credit sa mga opsyon ng deferred purchase.",
+          "available_balance_description": "%{amount} ang available",
+          "use_remaining_for_subscription_charges_label": "Gamitin ang store credit para sa mga susunod na bayarin sa subscription",
+          "balance_left_description": "%{amount} na lang ang natitira",
+          "subscription_renewal_preference_available": "Maaari mong gamitin ang natitirang store credit para sa mga susunod na bayarin sa subscription.",
+          "subscription_renewal_preference_removed": "Hindi gagamitin ang store credit para sa mga susunod na bayarin sa subscription."
         },
         "clear": "Malinaw",
         "billing_must_match_shipping_notice": "Ang billing address ng iyong paraan ng pagbabayad ay dapat tumugma sa shipping address.",
@@ -944,7 +949,8 @@
         "default_card_set": "{{card}} na ang iyong default na card",
         "ach_label": "Direktang Pag-debito ng ACH",
         "wero_label": "Wero",
-        "subscription_charges_payment_method_notice": "Gagamitin ang %{payment_method} para sa mga bayarin sa subscription"
+        "subscription_charges_payment_method_notice": "Gagamitin ang %{payment_method} para sa mga bayarin sa subscription",
+        "purchase_options_subscription_store_credit_agreement_label": "Unang gagamitin ang iyong store credit, at pagkatapos ay ang iyong paraan ng pagbabayad kapag naubos na ang iyong credit."
       },
       "processing": {
         "wait": {
@@ -1390,7 +1396,8 @@
         },
         "recommendations": {
           "title": "Baka magustuhan mo rin"
-        }
+        },
+        "thank_you_payments_app_pending_payment_description_buyer_action_required": "Ihahanda namin ang mga item na ito kapag natanggap na namin ang iyong bayad."
       },
       "vaulted": {
         "change_button": "Palitan",
@@ -1434,7 +1441,9 @@
           "ship_items_to": {
             "one": "Ipadala ang %{count} na aytem sa",
             "other": "Ipadala ang %{count} na aytem sa"
-          }
+          },
+          "change_pickup_location_link_label": "Baguhin ang lokasyon ng pagkuha",
+          "change_row_accessibility_label": "%{label}, %{change_label}"
         },
         "block_title": "Suriin ang iyong impormasyon",
         "item_header": {
@@ -1694,7 +1703,9 @@
         "available_of_item_count": {
           "one": "%{available} ng %{count} item",
           "other": "%{available} ng %{count} mga item"
-        }
+        },
+        "shared_location": "Iyong lokasyon",
+        "using_current_location": "Ginagamit ang iyong kasalukuyang lokasyon"
       },
       "split_delivery": {
         "accessibility": {
@@ -1764,7 +1775,12 @@
             "country_changed_heading": "Binago ang bansa",
             "change_country": "Baguhin ang bansa"
           },
-          "banner": "Na-update ang paraan ng paghahatid mo"
+          "banner": "Na-update ang paraan ng paghahatid mo",
+          "error_banner": {
+            "heading": "Dapat kunin at ipadala ang mga item sa loob ng parehong bansa",
+            "body": "Baguhin ang address ng paghahatid o %{select_pickup_location_link}",
+            "select_pickup_location_link": "pumili ng ibang lokasyon ng pagkuha"
+          }
         },
         "delivery_updated_toast": {
           "shipping_only": "Na-update na ang iyong delivery. {{shipping}}",
@@ -1778,6 +1794,13 @@
             "one": "{{count}} item ang natanggal.",
             "other": "{{count}} na item ang natanggal."
           }
+        },
+        "not_allowed_banner": {
+          "heading": "Dapat gumamit ang mga item ng parehong paraan ng paghahatid",
+          "body_ship": "Baguhin ang address ng paghahatid o %{ship_all_items_link}",
+          "ship_all_items_link": "ipadala ang lahat ng item",
+          "body_pickup": "Baguhin ang address ng paghahatid o %{pick_up_all_items_link}",
+          "pick_up_all_items_link": "kunin ang lahat ng item"
         }
       },
       "captcha": {
@@ -1922,7 +1945,9 @@
         "first_shipment_shipping_option": {
           "one": "Unang pagpapadala: {{options}}",
           "other": "Unang mga shipment: {{options}}"
-        }
+        },
+        "recurring_subtotal_line": "Subskripsyon: {{recurring_total}}",
+        "recurring_shipping_line": "Paulit-ulit na pagpapadala: {{shipping_price}}"
       },
       "contact": {
         "optional_street_number_label": "Numero ng gusali (opsyonal)",
@@ -2031,7 +2056,16 @@
         "landmark_label": "Landmark",
         "optional_landmark_label": "Landmark (opsyonal)",
         "town_label": "Bayan",
-        "city_town_label": "Lungsod/Bayan"
+        "city_town_label": "Lungsod/Bayan",
+        "exterior_number_label": "Panlabas na numero",
+        "optional_exterior_number_label": "Numero sa labas (opsyonal)",
+        "interior_number_house_apartment_label": "Numero ng unit, bahay, apartment, atbp.",
+        "optional_interior_number_house_apartment_label": "Numero ng unit, bahay, apartment, atbp. (opsyonal)",
+        "neighborhood_or_sin_colonia_label": "Kapaligiran (i-type ang 'Sin Colonia' kung wala)",
+        "optional_neighborhood_or_sin_colonia_label": "Lugar (opsyonal)",
+        "delivery_references_label": "Mga sanggunian sa paghahatid",
+        "optional_delivery_references_label": "Mga sanggunian sa paghahatid (opsyonal)",
+        "municipality_or_borough_label": "Bayan o borough"
       },
       "delivery_options": {
         "free_total_label": "Libre",
@@ -2617,13 +2651,57 @@
             "other": "Unang %{count} na bayad na %{total_price} bawat isa"
           },
           "following_cycles": ", pagkatapos ay %{total_price} kada %{interval}",
-          "first_cycles_single": "Unang bayad %{total_price}"
+          "first_cycles_single": "Unang bayad %{total_price}",
+          "following_cycles_by_interval": {
+            "day": {
+              "one": ", pagkatapos ay %{total_price} tuwing ika-%{count} araw",
+              "other": ", pagkatapos ay %{total_price} tuwing %{count} araw"
+            },
+            "day_single": ", pagkatapos ay %{total_price} araw-araw",
+            "week": {
+              "one": ", pagkatapos ay %{total_price} tuwing %{count} linggo",
+              "other": ", pagkatapos ay %{total_price} tuwing %{count} linggo"
+            },
+            "week_single": ", pagkatapos ay %{total_price} bawat linggo",
+            "month": {
+              "one": ", pagkatapos ay %{total_price} bawat %{count} buwan",
+              "other": ", pagkatapos ay %{total_price} tuwing %{count} buwan"
+            },
+            "month_single": ", pagkatapos ay %{total_price} buwan-buwan",
+            "year": {
+              "one": ", pagkatapos ay %{total_price} bawat %{count} taon",
+              "other": ", pagkatapos ay %{total_price} tuwing %{count} taon"
+            },
+            "year_single": ", pagkatapos ay %{total_price} bawat taon"
+          }
         },
         "recurring_totals_with_initial_order_shipping_discount_with_policies": {
           "first_cycles": {
             "one": ", pagkatapos ay %{count} na pagbabayad sa halagang %{total_price}",
             "other": ", pagkatapos ay %{count} na bayad sa halagang %{total_price} bawat isa"
           }
+        },
+        "recurring_totals_by_interval": {
+          "day": {
+            "one": "%{total_price} bawat %{count} araw",
+            "other": "%{total_price} tuwing %{count} araw"
+          },
+          "day_single": "%{total_price} araw-araw",
+          "week": {
+            "one": "%{total_price} tuwing %{count} linggo",
+            "other": "%{total_price} tuwing %{count} linggo"
+          },
+          "week_single": "%{total_price} tuwing linggo",
+          "month": {
+            "one": "%{total_price} bawat %{count} buwan",
+            "other": "%{total_price} bawat %{count} buwan"
+          },
+          "month_single": "%{total_price} bawat buwan",
+          "year": {
+            "one": "%{total_price} bawat %{count} taon",
+            "other": "%{total_price} tuwing %{count} taon"
+          },
+          "year_single": "%{total_price} bawat taon"
         }
       },
       "customer_payment_methods": {
@@ -3074,7 +3152,9 @@
         "address_address2_contains_email": "Hindi maaaring maglaman ng email address ang Address2",
         "address_city_contains_url": "Hindi maaaring maglaman ng URL ang lungsod",
         "address_city_contains_email": "Hindi maaaring maglaman ng email address ang lungsod",
-        "address_phone_too_long": "Masyadong mahaba ang numero ng telepono (hanggang 255 character lamang)"
+        "address_phone_too_long": "Masyadong mahaba ang numero ng telepono (hanggang 255 character lamang)",
+        "address_address1_postal_code_only": "Maglagay ng kalye at numero ng bahay",
+        "address_colonia_or_sin_colonia_blank": "Maglagay ng kapitbahayan, o i-type ang 'Sin Colonia' kung wala"
       },
       "order_errors": {
         "creation_failure": "Nagkaroon ng problema sa paggawa ng iyong order. Subukang muli, o makipag-ugnayan sa amin para sa karagdagang detalye.",
@@ -4769,7 +4849,8 @@
       "credit_card_title": "Credit card",
       "captcha": {
         "load_failed_error": "Hindi ma-load ang CAPTCHA. Subukan muli.",
-        "title_accessibility_label": "Kumpletuhin ang CAPTCHA upang magpatuloy"
+        "title_accessibility_label": "Kumpletuhin ang CAPTCHA upang magpatuloy",
+        "verification_failed_error": "Hindi ma-verify ang CAPTCHA. Subukan muli."
       },
       "card_on_file_consent_required": "Lagyan ng tsek ang kahon para i-save ang card na ito"
     },
@@ -5133,7 +5214,27 @@
         "description_accessibility_label": "Paglalarawan",
         "price_accessibility_label": "Presyo",
         "product_image_accessibility_label": "Larawan ng produkto"
-      }
+      },
+      "due_after_checkout": {
+        "day": {
+          "one": "Dapat bayaran {{count}} araw pagkatapos mag-checkout",
+          "other": "Dapat bayaran {{count}} araw matapos ang checkout"
+        },
+        "week": {
+          "one": "Dapat bayaran {{count}} linggo pagkatapos mag-checkout",
+          "other": "Dapat bayaran {{count}} linggo pagkatapos mag-checkout"
+        },
+        "month": {
+          "one": "Dapat bayaran pagkalipas ng {{count}} buwan matapos mag-checkout",
+          "other": "Dapat bayaran {{count}} buwan matapos ang checkout"
+        },
+        "year": {
+          "one": "Dapat bayaran {{count}} taon pagkatapos mag-checkout",
+          "other": "Dapat bayaran {{count}} taon pagkatapos mag-checkout"
+        }
+      },
+      "due_later": "DueDate sa ibang petsa",
+      "due_today": "Dapat ipasa ngayong araw"
     },
     "addresses": {
       "add_button": "Idagdag ang address",
@@ -5370,6 +5471,32 @@
                 "due_on_fulfillment": "Ang balanse ay dapat bayaran kapag naisakatuparan na ang lahat ng items sa order na ito.",
                 "due_on_receipt": "Makakatanggap ka ng invoice para sa natitirang balanse.",
                 "due_on_date": "Ang balanse ay dapat bayaran sa {{dueDate}}."
+              },
+              "balance": {
+                "due_after_checkout": {
+                  "day": {
+                    "one": "Ang balanse ay dapat bayaran {{count}} araw pagkatapos mag-checkout.",
+                    "other": "Ang balanse ay dapat bayaran {{count}} araw matapos ang checkout."
+                  },
+                  "week": {
+                    "one": "Ang natitirang balanse ay dapat bayaran {{count}} linggo matapos ang checkout.",
+                    "other": "Ang natitirang balanse ay dapat bayaran {{count}} linggo matapos ang checkout."
+                  },
+                  "month": {
+                    "one": "Ang natitirang balanse ay dapat bayaran {{count}} buwan matapos ang checkout.",
+                    "other": "Ang natitirang balanse ay dapat bayaran {{count}} buwan matapos ang checkout."
+                  },
+                  "year": {
+                    "one": "Ang balanse ay dapat bayaran {{count}} taon pagkatapos mag-checkout.",
+                    "other": "Ang balanse ay dapat bayaran {{count}} taon pagkatapos mag-checkout."
+                  }
+                },
+                "due_later": "Ang natitirang balanse ay babayaran sa ibang pagkakataon.",
+                "due_on_date": "Ang balanse ay dapat mabayaran sa {{dueDate}}.",
+                "due_on_each_fulfillment": "Ang natitirang balanse ay dapat nang bayaran habang tinatapos ang mga item sa order na ito.",
+                "due_on_fulfillment": "Ang balanse ay dapat bayaran kapag naisakatuparan na ang lahat ng items sa order na ito.",
+                "title_due_today": "Dapat ipasa ngayong araw",
+                "title_payment_due": "Kailangan na ang bayad"
               }
             },
             "deposit": {
@@ -5399,7 +5526,8 @@
           "total_balance": "Kabuuan ng balanse",
           "pay_now": "Magbayad na",
           "pay_now_accessibility_label": "Magbayad na ngayon para sa order na {{orderName}}",
-          "title": "Katayuan ng pagbabayad"
+          "title": "Katayuan ng pagbabayad",
+          "confirm_order": "Kumpirmahin ang order"
         },
         "subtitle": "Naipadala {{date}}",
         "title": "Mag-order ng {{name}}"
