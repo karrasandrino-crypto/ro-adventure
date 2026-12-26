@@ -1392,7 +1392,8 @@
         "in_store_purchase": "Pagbili sa tindahan",
         "hsa_qualification": {
           "review_pending": "Sinusuri namin ang iyong health survey. Makukuha ang iyong bayad kapag na-isyu na ang iyong Letter of Medical Necessity. Makakatanggap ka ng email ng kumpirmasyon sa lalong madaling panahon.",
-          "review_pending_pickup": "Sinusuri namin ang iyong health survey. Makukuha ang iyong bayad kapag naisyu na ang iyong Letter of Medical Necessity."
+          "review_pending_pickup": "Sinusuri namin ang iyong health survey. Makukuha ang iyong bayad kapag naisyu na ang iyong Letter of Medical Necessity.",
+          "review_pending_reimbursement": "Sinusuri ng isang partner clinician ng Truemed ang iyong health survey. Makukuha ang iyong bayad kapag na-isyu na ang iyong Letter of Medical Necessity. Pagkatapos nito, maaari kang magsumite ng claim sa iyong benefits provider upang mabayaran ka muli mula sa iyong HSA/FSA account."
         },
         "recommendations": {
           "title": "Baka magustuhan mo rin"
@@ -1443,7 +1444,8 @@
             "other": "Ipadala ang %{count} na aytem sa"
           },
           "change_pickup_location_link_label": "Baguhin ang lokasyon ng pagkuha",
-          "change_row_accessibility_label": "%{label}, %{change_label}"
+          "change_row_accessibility_label": "%{label}, %{change_label}",
+          "step_completed": "Tapos na"
         },
         "block_title": "Suriin ang iyong impormasyon",
         "item_header": {
@@ -1498,7 +1500,8 @@
         "contact_information": "Makipag-ugnayan",
         "purchase_options_cancellation_policy": "Mga pagkansela",
         "cookie_preferences": "Kukis",
-        "terms_and_policies": "Mga tuntunin at patakaran"
+        "terms_and_policies": "Mga tuntunin at patakaran",
+        "contact": "Makipag-ugnayan"
       },
       "local_pickup": {
         "pickup_unavailable_banner_body": {
@@ -2065,7 +2068,74 @@
         "optional_neighborhood_or_sin_colonia_label": "Lugar (opsyonal)",
         "delivery_references_label": "Mga sanggunian sa paghahatid",
         "optional_delivery_references_label": "Mga sanggunian sa paghahatid (opsyonal)",
-        "municipality_or_borough_label": "Bayan o borough"
+        "municipality_or_borough_label": "Bayan o borough",
+        "exact_directions_label": "Address (eksaktong direksyon)",
+        "full_address_label": "Tirahan",
+        "street_address_label": "Address sa kalye",
+        "street_building_house_number_label": "Pangalan ng kalye, Gusali, Blg. ng bahay",
+        "street_building_site_no_label": "Kalye, pangalan ng gusali/lugar, blg.",
+        "building_name_villa_street_label": "Pangalan ng gusali, blg. ng villa, kalye",
+        "detailed_street_address_label": "Detalyadong address sa kalye",
+        "street_label": "Kalye",
+        "optional_street_label": "Kalye (opsyonal)",
+        "number_label": "Numero",
+        "optional_number_label": "Numero (opsyonal)",
+        "building_number_label": "Numero ng gusali",
+        "optional_building_number_label": "Numero ng gusali (opsyonal)",
+        "house_number_label": "Numero ng bahay",
+        "optional_house_number_label": "Numero ng bahay (opsyonal)",
+        "street_name_only_label": "Pangalan ng kalye",
+        "optional_street_name_only_label": "Pangalan ng kalye (opsyonal)",
+        "house_flat_etc_label": "Bahay, apartment, atbp.",
+        "optional_house_flat_etc_label": "Bahay, apartment, atbp. (opsyonal)",
+        "apartment_floor_entrance_label": "Apartamento, palapag, pasukan, atbp.",
+        "optional_apartment_floor_entrance_label": "Apartamento, palapag, pasukan, atbp. (opsyonal)",
+        "address_line_2_label": "Linya ng address 2",
+        "optional_address_line_2_label": "Linya ng address 2 (opsyonal)",
+        "apartment_floor_label": "Apartamento, palapag, atbp.",
+        "optional_apartment_floor_label": "Apartamento, palapag, atbp. (opsyonal)",
+        "floor_unit_label": "Palapag / yunit",
+        "optional_floor_unit_label": "Palapag / yunit (opsyonal)",
+        "apartment_office_house_block_label": "Apartamento, opisina, bahay, bloke",
+        "optional_apartment_office_house_block_label": "Apartamento, opisina, bahay, bloke (opsyonal)",
+        "tower_apt_house_complex_label": "Torre, apartment, bahay, kompleks",
+        "optional_tower_apt_house_complex_label": "Torre, apto, bahay, kompleks (opsyonal)",
+        "condo_house_or_reference_label": "Kondominyo, bahay, o sanggunian",
+        "optional_condo_house_or_reference_label": "Kondominyo, bahay, o sanggunian (opsyonal)",
+        "apartment_floor_additional_number_label": "Apartamento, palapag, karagdagang numero",
+        "optional_apartment_floor_additional_number_label": "Apartamento, palapag, karagdagang numero (opsyonal)",
+        "apartment_floor_office_label": "Apartamento, palapag, opisina, atbp.",
+        "optional_apartment_floor_office_label": "Apartamento, palapag, opisina, atbp. (opsyonal)",
+        "block_floor_flat_label": "Bl bloke, sahig, patag",
+        "optional_block_floor_flat_label": "Bl bloke, palapag, flat (opsyonal)",
+        "other_details_label": "Iba pang mga detalye",
+        "optional_other_details_label": "Iba pang mga detalye (opsyonal)",
+        "address_details_label": "Mga detalye ng address",
+        "optional_address_details_label": "Mga detalye ng address (opsyonal)",
+        "area_street_sector_colony_label": "Pook, kalye, sektor, kolonya",
+        "optional_area_street_sector_colony_label": "Lugar, kalye, sektor, kolonya (opsyonal)",
+        "interior_number_label": "Numero ng unit, bahay, apartment, atbp.",
+        "optional_interior_number_label": "Numero ng unit, bahay, apartment, atbp. (opsyonal)",
+        "neighborhood_or_village_label": "Kapaligiran / Nayon",
+        "optional_neighborhood_or_village_label": "Subdivision / Nayon (opsyonal)",
+        "hay_district_label": "Distrito",
+        "optional_hay_district_label": "Distrito (optional)",
+        "township_district_label": "Pook / Distrito",
+        "optional_township_district_label": "Pook / Distrito (opsyonal)",
+        "ward_or_commune_label": "Barangay / Komuna",
+        "optional_ward_or_commune_label": "Ward / Komuna (opsyonal)",
+        "place_label": "Lungsod",
+        "city_or_municipality_label": "Lungsod / Munisipalidad",
+        "canton_label": "Kanton",
+        "city_regency_label": "Lungsod / Regency",
+        "city_county_label": "Lungsod / KABIHASRA",
+        "city_or_settlement_label": "Lungsod / Pamayanan",
+        "province_or_city_label": "Lalawigan / Lungsod",
+        "department_label": "Departamento",
+        "mobile_phone_label": "Teleponong selular",
+        "optional_mobile_phone_label": "Mobile phone (opsyonal)",
+        "mobile_phone_celular_label": "Teleponong selular",
+        "optional_mobile_phone_celular_label": "Mobile phone (opsyonal)"
       },
       "delivery_options": {
         "free_total_label": "Libre",
@@ -3412,7 +3482,8 @@
         "spend_permission_unavailable": "Hindi masuri ang pahintulot sa paggastos ng mamimili. Subukan muli mamaya.",
         "payment_method_unavailable": "Nagkaroon ng problema sa pagproseso ng iyong pagbabayad. Subukan muli gamit ang ibang paraan ng pagbabayad.",
         "no_payable_payment_line": "Hindi mabayaran ang order na ito. Makipag-ugnayan sa tindahan.",
-        "card_reentry_required": "Hindi magamit ang kard na ito. Idagdag itong muli o gumamit ng ibang paraan ng pagbabayad."
+        "card_reentry_required": "Hindi magamit ang kard na ito. Idagdag itong muli o gumamit ng ibang paraan ng pagbabayad.",
+        "decision_rule_block": "Hindi matapos ang order na ito. Makipag-ugnayan sa %{shop_name} para sa tulong."
       },
       "shipping_errors": {
         "shipping_method": "Nagbago ang mga opsyon sa pagpapadala para sa iyong order. Suriin ang iyong pinili.",
